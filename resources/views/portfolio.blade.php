@@ -26,8 +26,8 @@
         <section id="inicio" class="inicio">
             <div class="inicio-conteudo">
 
-                <p class="saudacao">Olá! Eu sou</p>
-                <h1>Felipe Pantarotti</h1>
+                <p class="saudacao">Olá! Me chamo</p>
+                <h1>João Guilherme Prado Lopes</h1>
                 <h2>Desenvolvedor em formação</h2>
                 <p>Estou em constante aprendizado na área de desenvolvimento de sistemas. 
                     Busco aprimorar minhas habilidades em programação, 
@@ -49,7 +49,7 @@
                 <div class="sobre-texto">
                     <h3>Quem sou eu?</h3>
                     <p>
-                        Meu nome é Felipe Pantarotti e sou estudante de Desenvolvimento de Sistemas, com foco em programação e desenvolvimento web.
+                        Meu nome é João Guilherme e sou estudante de Desenvolvimento de Sistemas, com foco em programação e desenvolvimento web.
                         Estou sempre buscando aprender novas tecnologias, aperfeiçoar minhas habilidades e colocar meus conhecimentos em prática 
                         por meio de projetos que envolvam lógica de programação, criação de interfaces e desenvolvimento de sistemas.
                         Este portfólio reúne alguns dos meus projetos, minha evolução como desenvolvedor e minha dedicação em construir soluções cada vez melhores. 
@@ -227,11 +227,11 @@
                 <div class="contato-container">
                     <div class="contato-item">
                         <h3>Email</h3>
-                        <p>felipepantarotti@gmail.com</p>
+                        <p>joaoguilhermepradolopes@gmail.com</p>
                     </div>
                     <div class="contato-item">
                         <h3>GitHub</h3>
-                        <p>github.com/FelipePantarotti</p>
+                        <p>github.com/GuilhermeBattiston</p>
                     </div>
                 </div>
             </section>
@@ -240,7 +240,7 @@
 
     <footer>
         <p>
-            Desenvolvido por <a href="https://felipeg315.devlook.xyz"> Felipe Pantarotti</a> • 2026
+            Desenvolvido por <a href="https://joao315.devlook.xyz"> João Guilherme Prado Lopes</a> • 2026
         </p>
     </footer>
 </body>
